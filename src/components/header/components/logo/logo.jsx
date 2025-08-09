@@ -29,19 +29,3 @@ export const Logo = styled(LogoContainer)`
   display: flex;
   margin-top: -21px;
 `;
-
-// fetch(
-// 	'https://api.openweathermap.org/data/2.5/weather?q=Moscow&units=metric&lang=ru&appid=812b6b2be100c34af1784cadb892d18d',
-// )
-// 	.then((res) => res.json())
-// 	.then(({ name, main, weather }) => {
-// 		setCity(name);
-// 		setTemperature(Math.round(main.temp));
-// 		setWeather(weather[0].description);
-// 	});
-
-// fetch(
-//   'https://api.openweathermap.org/data/2.5/weather?q=Moscow&units=metric&lang=ru&appid=812b6b2be100c34af1784cadb892d18d',
-// )
-//   .then((data) => data.json())
-//   .then(console.log);

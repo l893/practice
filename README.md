@@ -26,7 +26,7 @@
 
 Схема для redux store (на клиенте):
 
-- user: id / login / roleId
+- user: id / login / roleId / session
 - posts: массив, где один элемент - это post: id / title / imageUrl / publishedAt / commentCount
 - post: id / title / imageUrl / content / publishedAt / comments: массив, где один элемент - это comment: id / author / content/ publishedAt
 - users: массив, где один элемент - это user: id / login / registedAt / role
