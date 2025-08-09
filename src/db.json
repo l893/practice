@@ -3,20 +3,20 @@
     {
       "id": "001",
       "login": "anton",
-      "password": "qwerty123",
+      "password": "qwe123",
       "registed_at": "2050-09-22",
       "role_id": 0
     },
     {
       "login": "ivan",
-      "password": "qwerty123",
+      "password": "qwe123",
       "registed_at": "2049-05-22 05:12",
       "role_id": 2,
       "id": "uRoRcNX"
     },
     {
       "login": "ivan2",
-      "password": "qwerty123",
+      "password": "qwe123",
       "registed_at": "2064-10-08 19:34",
       "role_id": 2,
       "id": "ksyIT9p"

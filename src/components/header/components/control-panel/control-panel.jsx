@@ -32,8 +32,8 @@ const ControlPanelContainer = ({ className }) => {
   const onLogout = () => {
     dispatch(logout(session));
     //!!!!!!!!!!!!!!!!!!
-    // sessionStorage.removeItem('userData');
-    session.removeItem('userData');
+    // session.removeItem('userData');
+    sessionStorage.removeItem('userData');
   };
 
   const isAdmin = checkAccess([ROLE.ADMIN], roleId);
