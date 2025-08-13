@@ -31,8 +31,6 @@ const ControlPanelContainer = ({ className }) => {
 
   const onLogout = () => {
     dispatch(logout(session));
-    //!!!!!!!!!!!!!!!!!!
-    // session.removeItem('userData');
     sessionStorage.removeItem('userData');
   };
 

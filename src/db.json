@@ -17,9 +17,9 @@
     {
       "login": "ivan2",
       "password": "qwe123",
-      "registed_at": "2064-10-08 19:34",
+      "registed_at": "2040-11-19 09:58",
       "role_id": 2,
-      "id": "ksyIT9p"
+      "id": "Z4yTLzd"
     }
   ],
   "roles": [
@@ -189,5 +189,48 @@
       "published_at": "2045-06-01"
     }
   ],
-  "comments": []
+  "comments": [
+    {
+      "author_id": "001",
+      "post_id": "001",
+      "published_at": "2060-11-02 23:25",
+      "content": "resygsre etewt",
+      "id": 1
+    }
+  ],
+  "sessions": [
+    {
+      "hash": "0.27402421465614079654216084236395545303821563720703",
+      "user": {
+        "id": "001",
+        "login": "anton",
+        "password": "qwe123",
+        "registeredAt": "2050-09-22",
+        "roleId": 0
+      },
+      "id": 1
+    },
+    {
+      "hash": "0.21408099880207320797609327200916595757007598876953",
+      "user": {
+        "id": "001",
+        "login": "anton",
+        "password": "qwe123",
+        "registeredAt": "2050-09-22",
+        "roleId": 0
+      },
+      "id": 2
+    },
+    {
+      "hash": "0.78232960127902151370449246314819902181625366210938",
+      "user": {
+        "id": "001",
+        "login": "anton",
+        "password": "qwe123",
+        "registeredAt": "2050-09-22",
+        "roleId": 0
+      },
+      "id": 3
+    }
+  ]
 }

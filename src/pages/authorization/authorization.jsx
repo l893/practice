@@ -29,7 +29,7 @@ const authFormShema = yup.object().shape({
       /^[\w#%]+$/,
       'Неверно заполнен пароль. Допускаются буквы, цифры и знаки # %',
     )
-    .min(6, 'Неверно заполнен пароль. Минимум 6 символа.') //!!!!!!!!!!!!!!! Неверно заполнен !!логин.!!
+    .min(6, 'Неверно заполнен пароль. Минимум 6 символа.')
     .max(30, 'Неверно заполнен пароль. Максимцм 30 символов.'),
 });
 
@@ -70,8 +70,7 @@ const AuthorizationContainer = ({ className }) => {
       }
 
       dispatch(setUser(res));
-      //!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!  // ???
-      // sessionStorage.setItem('userData', JSON.stringify(res));
+      sessionStorage.setItem('userData', JSON.stringify(res));
     });
   };
 
