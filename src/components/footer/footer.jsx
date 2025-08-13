@@ -19,7 +19,7 @@ const FooterContainer = ({ className }) => {
   }, []);
 
   return (
-    <div className={className}>
+    <footer className={className}>
       <div>
         <div>Блог веб-разработчика</div>
         <div>web@developer.ru</div>
@@ -36,7 +36,7 @@ const FooterContainer = ({ className }) => {
           {temperature} градусов, {weather}
         </div>
       </div>
-    </div>
+    </footer>
   );
 };
 

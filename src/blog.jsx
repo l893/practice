@@ -2,9 +2,10 @@ import { useLayoutEffect } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import { useDispatch } from 'react-redux';
 import { Error, Header, Footer, Modal } from './components';
+// import { Authorization, Main, Post, Registration, Users } from './pages';
 import { Authorization, Post, Registration, Users } from './pages';
 import { setUser } from './actions';
-// import { ERROR } from './constants';
+import { ERROR } from './constants';
 import styled from 'styled-components';
 
 const AppColumn = styled.div`
@@ -52,12 +53,15 @@ export const Blog = () => {
             <Route path="/login" element={<Authorization />} />
             <Route path="/register" element={<Registration />} />
             <Route path="/users" element={<Users />} />
-            <Route path="/post" element={<div>Новая статья</div>} />
+            {/* <Route path="/post" element={<div>Новая статья</div>} /> */}
+            <Route path="/post" element={<Post />} />
             <Route path="/post/:id" element={<Post />} />
+            <Route path="/post/:id/edit" element={<Post />} />
             <Route path="*" element={<div>Ошибка</div>} />
           </Routes>
         </Page>
         <Footer />
+        <Modal />
       </AppColumn>
     </>
   );
