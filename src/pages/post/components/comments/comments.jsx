@@ -70,7 +70,7 @@ export const Comments = styled(CommentsContainer)`
     display: flex;
     width: 100%;
     margin: 20px 0 0;
-    padding: 0.1px;
+    padding: 1px 0 0 0;
   }
 
   & .new-comment textarea {
