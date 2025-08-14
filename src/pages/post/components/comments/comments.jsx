@@ -17,6 +17,11 @@ const CommentsContainer = ({ className, comments, postId }) => {
   const requestServer = useServerRequest();
 
   const onNewCommentAdd = (userId, postId, content) => {
+    //!!!
+    if (content.trim() === '') {
+      return;
+    }
+
     dispatch(addCommentAsync(requestServer, userId, postId, content));
     setNewComment('');
   };
