@@ -61,7 +61,7 @@ export const PostCard = styled(PostCardContainer)`
   }
 
   & h4 {
-    margin: 0;
+    margin: 0 0 5px;
   }
 
   & .post-card-info {

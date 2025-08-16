@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
 // import { Pagination, PostCard, Search } from './components';
-import { PostCard } from './components';
+import { Pagination, PostCard } from './components';
 import { useServerRequest } from '../../hooks';
 import { PAGINATION_LIMIT } from '../../constants';
 // import { debounce, getLastPageFromLinks } from './utils';
+import { getLastPageFromLinks } from './utils';
 import styled from 'styled-components';
 
 const MainContainer = ({ className }) => {
@@ -20,7 +21,7 @@ const MainContainer = ({ className }) => {
     requestServer('fetchPosts', searchPhrase, page, PAGINATION_LIMIT)
       .then(({ res: { posts, links } }) => {
         setPosts(posts);
-        // setLastPage(getLastPageFromLinks(links));
+        setLastPage(getLastPageFromLinks(links));
         setIsLoading(false);
       })
       .catch(() => {
@@ -62,6 +63,7 @@ const MainContainer = ({ className }) => {
           <div className="no-post-found">Статьи не найдены</div>
         )}
       </div>
+      {/* <Pagination page={page} lastPage={lastPage} setPage={setPage} /> */}
       {lastPage > 1 && posts.length > 0 && (
         <Pagination page={page} lastPage={lastPage} setPage={setPage} />
       )}
