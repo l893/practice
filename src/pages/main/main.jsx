@@ -1,10 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
-// import { Pagination, PostCard, Search } from './components';
-import { Pagination, PostCard } from './components';
+import { Pagination, PostCard, Search } from './components';
 import { useServerRequest } from '../../hooks';
 import { PAGINATION_LIMIT } from '../../constants';
-// import { debounce, getLastPageFromLinks } from './utils';
-import { getLastPageFromLinks } from './utils';
+import { debounce, getLastPageFromLinks } from './utils';
 import styled from 'styled-components';
 
 const MainContainer = ({ className }) => {
@@ -30,18 +28,18 @@ const MainContainer = ({ className }) => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [requestServer, page, shouldSearch]);
 
-  // const startDelayedSearch = useMemo(() => debounce(setShouldSearch, 2000), []);
+  const startDelayedSearch = useMemo(() => debounce(setShouldSearch, 2000), []);
 
-  // const onSearch = ({ target }) => {
-  //   setSearchPhrase(target.value);
-  //   setPage(1);
-  //   startDelayedSearch(!shouldSearch);
-  // };
+  const onSearch = ({ target }) => {
+    setSearchPhrase(target.value);
+    setPage(1);
+    startDelayedSearch(!shouldSearch);
+  };
 
   return (
     <div className={className}>
       <div className="post-and-search">
-        {/* <Search searchPhrase={searchPhrase} onChange={onSearch} /> */}
+        <Search searchPhrase={searchPhrase} onChange={onSearch} />
         {isLoading ? (
           <div className="loading">Загрузка...</div>
         ) : posts.length > 0 ? (
@@ -63,7 +61,6 @@ const MainContainer = ({ className }) => {
           <div className="no-post-found">Статьи не найдены</div>
         )}
       </div>
-      {/* <Pagination page={page} lastPage={lastPage} setPage={setPage} /> */}
       {lastPage > 1 && posts.length > 0 && (
         <Pagination page={page} lastPage={lastPage} setPage={setPage} />
       )}
