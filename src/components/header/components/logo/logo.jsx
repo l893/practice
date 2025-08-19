@@ -6,7 +6,6 @@ const LargeText = styled.div`
   font-size: 48px;
   font-weight: 600;
   line-height: 48px;
-  // margin-top: 17px;
   margin-top: 11px;
 `;
 

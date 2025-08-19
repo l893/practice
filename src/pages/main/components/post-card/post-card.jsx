@@ -67,7 +67,6 @@ export const PostCard = styled(PostCardContainer)`
   & .post-card-info {
     display: flex;
     justify-content: space-between;
-    //!!! (add align-items: center;)
     align-items: center;
     margin-top 5px;
   }
@@ -76,7 +75,7 @@ export const PostCard = styled(PostCardContainer)`
     display: flex;
   }
 
-  // & .commentsCount {
+
   & .comments-count {
     display: flex;
   }

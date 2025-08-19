@@ -17,7 +17,6 @@ const CommentsContainer = ({ className, comments, postId }) => {
   const requestServer = useServerRequest();
 
   const onNewCommentAdd = (userId, postId, content) => {
-    //!!!
     if (content.trim() === '') {
       return;
     }
