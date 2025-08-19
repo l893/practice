@@ -19,7 +19,6 @@ export const removePostComment = async (hash, postId, id) => {
 
   const post = await getPost(postId);
 
-  // const commentsWithAuthor = await getPostCommentsWithAuthor();
   const commentsWithAuthor = await getPostCommentsWithAuthor(postId);
 
   return {

@@ -19,7 +19,6 @@ export const addPostComment = async (hash, userId, postId, content) => {
 
   const post = await getPost(postId);
 
-  // const commentsWithAuthor = await getPostCommentsWithAuthor();
   const commentsWithAuthor = await getPostCommentsWithAuthor(postId);
 
   return {

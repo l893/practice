@@ -18,7 +18,7 @@ export const fetchPost = async (postId) => {
     };
   }
 
-  const commentsWithAuthor = await getPostCommentsWithAuthor();
+  const commentsWithAuthor = await getPostCommentsWithAuthor(postId);
 
   return {
     error: null,

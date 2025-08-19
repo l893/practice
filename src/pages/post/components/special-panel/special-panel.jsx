@@ -40,7 +40,6 @@ const SpecialPanelContainer = ({ className, id, publishedAt, editButton }) => {
             inactive={true}
             id="fa-calendar-o"
             margin="-1px 7px 0 0"
-            // margin="0 7px 0 0"
             size="18px"
           />
         )}
@@ -76,11 +75,6 @@ export const SpecialPanel = styled(SpecialPanelContainer)`
   & .buttons {
     display: flex;
   }
-
-  // & i {
-  //   position: relative;
-  //   top: -1px;
-  // }
 `;
 
 SpecialPanel.propTypes = {
