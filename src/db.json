@@ -11,8 +11,15 @@
       "login": "ivan",
       "password": "qwe123",
       "registed_at": "2049-05-22 05:12",
-      "role_id": 2,
+      "role_id": 1,
       "id": "uRoRcNX"
+    },
+    {
+      "login": "john",
+      "password": "qwe123",
+      "registed_at": "2061-01-01 05:34",
+      "role_id": 2,
+      "id": "SRBrVnC"
     }
   ],
   "roles": [
@@ -219,5 +226,17 @@
       "id": 5
     }
   ],
-  "sessions": []
+  "sessions": [
+    {
+      "hash": "0.58052462854300612704605555336456745862960815429688",
+      "user": {
+        "id": "001",
+        "login": "anton",
+        "password": "qwe123",
+        "registeredAt": "2050-09-22",
+        "roleId": 0
+      },
+      "id": 1
+    }
+  ]
 }

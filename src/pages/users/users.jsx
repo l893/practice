@@ -46,7 +46,6 @@ const UsersContainer = ({ className }) => {
   };
 
   return (
-    // <PrivateContent accass={[ROLE.ADMIN]} serverError={errorMessage}>
     <PrivateContent access={[ROLE.ADMIN]} serverError={errorMessage}>
       <div className={className}>
         <H2>Пользователи</H2>
@@ -79,7 +78,5 @@ export const Users = styled(UsersContainer)`
   align-items: center;
   margin: 0 auto;
   width: 570px;
-
-  //??
   font-size: 18px;
 `;

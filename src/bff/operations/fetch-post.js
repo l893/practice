@@ -10,6 +10,7 @@ export const fetchPost = async (postId) => {
   } catch (postError) {
     error = postError;
   }
+
   if (error) {
     return {
       error,
